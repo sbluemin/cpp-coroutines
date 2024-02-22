@@ -1,0 +1,19 @@
+{
+    "configurations": [
+        {
+            "name": "Linux",
+            "includePath": [
+                "${workspaceFolder}/**"
+            ],
+            "defines": [],
+            "compilerPath": "/usr/bin/clang++-9",
+            "intelliSenseMode": "linux-clang-x64",
+            "compilerArgs": [
+                "-stdlib=libc++",
+                "-std=c++2a",
+                "-lpthread"
+            ]
+        }
+    ],
+    "version": 4
+}
